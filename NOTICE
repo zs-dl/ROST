@@ -1,0 +1,22 @@
+ROST source code
+
+The repository source comes from the implementation accompanying
+Recipient-Oriented Spectral Transfer for Multi-view Clustering. The
+supplied ROST source includes no project-level license grant.
+
+Third-party runtime dependencies
+
+Dependencies are installed separately. This repository contains no
+third-party dependency source or binaries. Each dependency distribution
+includes its applicable license and any bundled-component notices.
+
+NumPy           https://numpy.org/
+SciPy           https://scipy.org/
+scikit-learn    https://scikit-learn.org/
+threadpoolctl   https://github.com/joblib/threadpoolctl
+joblib          https://joblib.readthedocs.io/
+Narwhals        https://narwhals-dev.github.io/narwhals/
+cloudpickle     https://github.com/cloudpipe/cloudpickle
+
+The build backend is Hatchling (https://hatch.pypa.io/), which is also
+installed separately and carries its own license.
